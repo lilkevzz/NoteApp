@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Note App</title>
+
+    <link rel="stylesheet" href="../Static/CSS files/panels.css">
+    <link rel="stylesheet" href="../Static/CSS files/components.css">
+    <link rel="stylesheet" href="../Static/CSS files/main.css">
+    <link rel="stylesheet" href="../Static/CSS files/add notes/addnote.css">
+    
+</head>
+<body>
+    <div class="parent-panel">
+        <div class="panel-top glass-card">
+            <header>
+                <nav class="navbar">
+                    <h1>Notes</h1>
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </nav>
+            </header>
+        </div>
+        
+            <div class="panel-bottom-left">
+                <ul class="toolbar">
+                    <li><button id="all_notes" class="btn-grad">All Notes</button></li>
+                    <li><button id="note_board" class="btn-grad">Note Board</button></li>
+                    <li><button id="deleted_notes" class="btn-grad">Deleted Notes</button></li>
+                </ul>
+            </div>
+        
+        <div class="panel-bottom-right">
+            <div id="content">
+                <input type="text" id="noteInput" placeholder="Enter your note here...">
+                <button id="addBtn">Add note</button>
+                <ul id="notesList">
+                    <!-- List of notes will be populated here -->
+                    <!-- Javascript will handle the listing -->
+                </ul>
+            </div>
+        </div>
+    </div>
+    
+
+<script src="../Static/Script/addnote.js"></script>
+<script src="../Static/Script/toolbar.js"></script>
+
+
+</body>
+</html>

@@ -1,0 +1,31 @@
+.parent-panel {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(5, 1fr);
+    gap: 8px;
+    height: 100vh;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.panel-top {
+    grid-column: span 5 / span 5;
+    width: 100%;
+    height: 100%;
+}
+
+.panel-bottom-left {
+    grid-column: 1;
+    grid-row: span 4 / span 4;
+    grid-row-start: 2;
+    width: 100%;
+    height: 100%;
+}
+
+.panel-bottom-right {
+    grid-column: 2 / span 4;
+    grid-row: span 4 / span 4;
+    grid-row-start: 2;
+    width: 100%;
+    height: 100%;
+}

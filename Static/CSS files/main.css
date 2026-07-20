@@ -1,0 +1,53 @@
+/* General Styles */
+
+body {
+    background: black;
+    background-blend-mode: multiply,multiply;
+    font-family: Arial, sans-serif;
+    color: #ffffff;
+    min-height: 100vh;
+}
+
+
+.navbar {
+    color: #fff;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    gap: 20px;
+}
+
+/* Toolbar context: only override what actually needs to differ */
+.toolbar {
+    display: flex;
+    flex-direction: column;
+    list-style: none;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 10px;
+    margin: 0;
+    height: 100%;
+    box-sizing: border-box;
+}
+
+.toolbar li button.btn-grad {
+    display: flex;
+    justify-content: center;   /* replaces text-align: center once display is flex */
+    width: 160px;
+    margin: 0;                 /* .toolbar's own gap: 20px already handles spacing */
+    padding: 10px 20px;        /* smaller footprint to fit the sidebar */
+    border-radius: 8px;        /* slightly tighter radius for the sidebar look */
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+
