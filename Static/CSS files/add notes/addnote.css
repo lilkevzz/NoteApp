@@ -26,7 +26,6 @@
 #addBtn {
     background: rgba(255, 255, 255, 0.15);
     backdrop-filter: blur(9px);
-    -webkit-backdrop-filter: blur(9px);
     border: 1px solid rgba(255, 255, 255, 0.3);
     border-radius: 8px;
     padding: 10px 20px;
@@ -43,10 +42,11 @@
     padding: 0;
     margin: 0;
     width: 100%;
-    display: flex;
-    flex-direction: column;
+    display: grid;             /* Use grid layout for notes list */
+    grid-template-columns: repeat(5, 1fr); /* 5 columns for notes */
     gap: 10px;
-    overflow-y: auto;
+    overflow-y: auto;          /* Allow vertical scrolling if notes exceed the container height */
+    overflow-x: hidden;        /* Prevent horizontal scrolling */
 }
 
 #notesList li {
@@ -57,4 +57,17 @@
     border-radius: 8px;
     padding: 10px 14px;
     color: white;
+    
+    
+    text-align: left; 
+    font-size: 14px;
+
+    flex: 1;                    /* allows the note items to grow and fill available space */
+    height: 100px;              /* fixed height for each note item */
+    width: 80%;                 /* full width of the grid cell */
+    flex-shrink: 0;             /* prevents the note items from shrinking below their content size */
+    overflow: hidden;
+    text-overflow: ellipsis;    /* ensures that overflowing text is truncated with an ellipsis */
+    white-space: nowrap;        /* prevents text from wrapping to the next line */
+    
 }

@@ -1,3 +1,6 @@
+/*so basically, these will be the base styles for all the components in the app. 
+I will use these classes to style the components in the app.*/
+
 /* Base gradient button — used anywhere in the app */
 .btn-grad {
     background-image: linear-gradient(to right, #FF512F 0%, #F09819 51%, #FF512F 100%);

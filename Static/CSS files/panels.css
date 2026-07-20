@@ -1,3 +1,5 @@
+/*ginawan ko panel para easy nalng mag determine kung san part iedit*/
+
 .parent-panel {
     display: grid;
     grid-template-columns: repeat(5, 1fr);
